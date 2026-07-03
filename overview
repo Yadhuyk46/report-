@@ -1,0 +1,118 @@
+1. AIM
+
+Aim of the Project
+
+To develop an AI-powered web application called ResumeAI Pro that automates resume analysis by evaluating ATS compatibility, extracting candidate skills, generating AI-based suggestions, and producing downloadable reports to improve the recruitment process.
+
+2. ABSTRACT
+
+Abstract
+
+ResumeAI Pro is an AI-powered resume analyzer developed to automate the traditional resume screening process. Manual evaluation of resumes is time-consuming and may lead to inaccurate candidate selection. This system allows users to upload resumes in PDF format and performs intelligent analysis using Artificial Intelligence and Natural Language Processing (NLP).
+
+The application calculates ATS (Applicant Tracking System) scores, extracts technical and soft skills, identifies missing keywords, and provides personalized recommendations to improve resume quality. The system is developed using ReactJS for the frontend, Flask and Python for the backend, SQLite/MySQL for database management, and AI APIs such as Gemini, Groq, and Ollama for resume analysis.
+
+ResumeAI Pro reduces manual effort, improves recruitment efficiency, provides real-time resume evaluation, and helps job seekers create ATS-friendly resumes.
+
+3. SOFTWARE AND HARDWARE REQUIREMENTS
+Software Requirements
+Software	Purpose
+Operating System	Windows 10/11 or Linux
+Programming Language	Python
+Frontend	ReactJS, HTML, CSS, JavaScript
+Backend	Flask Framework
+Database	SQLite / MySQL
+AI Technologies	Gemini API, Groq API, Ollama, NLP
+IDE	Visual Studio Code
+Browser	Google Chrome / Microsoft Edge
+Version Control	Git
+Hardware Requirements
+Hardware	Specification
+Processor	Intel Core i3 or above
+RAM	Minimum 4 GB (8 GB Recommended)
+Storage	20 GB Free Disk Space
+Internet	Required for AI API Access
+Display	1366 × 768 Resolution or Higher
+4. ER DIAGRAM
+Entities
+1. User
+
+Attributes:
+
+User ID (Primary Key)
+Name
+Email
+Password
+Role
+Registration Date
+2. Resume
+
+Attributes:
+
+Resume ID (Primary Key)
+User ID (Foreign Key)
+Resume File
+ATS Score
+Suggestions
+Upload Date
+3. Admin
+
+Attributes:
+
+Admin ID
+Username
+Password
+Relationships
+One User can upload many Resumes.
+Each Resume belongs to one User.
+One Admin manages multiple Users and Resume records.
+Explanation for Viva
+
+The ER Diagram represents the database structure of ResumeAI Pro. It shows three main entities: User, Resume, and Admin. The User uploads resumes, which are stored in the Resume table along with ATS scores and AI-generated suggestions. The Admin manages users and monitors uploaded resumes. Relationships are maintained using User ID as the foreign key.
+
+5. DATA FLOW DIAGRAM (DFD)
+Level-0 DFD
+          USER
+            │
+            ▼
+     Resume Upload
+            │
+            ▼
+ ResumeAI Pro System
+            │
+            ▼
+     AI Processing
+            │
+            ▼
+ Database Storage
+            │
+            ▼
+ATS Score + Suggestions
+            │
+            ▼
+         USER
+DFD Explanation
+User registers and logs into the system.
+User uploads a resume in PDF format.
+The backend validates and extracts text from the resume.
+AI engine performs:
+Skill Extraction
+ATS Score Calculation
+Keyword Analysis
+Recommendation Generation
+Results are stored in the database.
+The system displays:
+ATS Score
+Skills
+Missing Keywords
+AI Suggestions
+User downloads the PDF report.
+6. CONCLUSION
+
+Conclusion
+
+ResumeAI Pro successfully automates the resume screening process using Artificial Intelligence. The system analyzes resumes, calculates ATS scores, extracts important skills, identifies missing keywords, and generates AI-based recommendations in real time.
+
+The project minimizes manual effort, improves recruitment efficiency, and helps job seekers optimize their resumes for Applicant Tracking Systems. It provides a secure, user-friendly, and scalable platform for HR departments, recruitment agencies, educational institutions, and job seekers.
+
+Future enhancements such as job recommendation systems, LinkedIn integration, voice-based resume analysis, multilingual support, and cloud deployment can further improve the capabilities of the application.
